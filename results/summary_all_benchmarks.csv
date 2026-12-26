@@ -1,0 +1,6 @@
+Benchmark,Dimension,TimeScale,Params,AdamEpochs,LBFGSIters,LinfError,RelL2Error,CPUTimeSec
+Exp1_HybridLogistic_Adaptive,1,Hybrid_nonuniform,1185,930,400,7.286e-04,3.431e-04,2.477
+Exp2_Quantum_q1.10_muW,1,Quantum_q1.10,673,1500,278,2.851e-05,2.339e-05,1.311
+Exp3_LotkaVolterra_2D,2,Hybrid_seasonal,1842,2500,600,3.540e-03,6.237e-04,8.455
+Exp4_StiffReaction_3D,3,Hybrid_stiff,1883,2000,600,5.988e-04,6.402e-04,7.756
+Exp5_NonlinearBVP_2ndOrder,2,Hybrid_BVP,1218,2000,500,3.668e-05,2.762e-05,6.960
